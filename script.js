@@ -10,8 +10,8 @@ const app = express();
 const port = 3000;
 app.use(
   cors({
-    origin: ["https://gemini-fake.netlify.app", "http://localhost:5173"],
-    credentials: true,
+    origin: "*", // ⚠️ chỉ để test, không dùng lâu dài
+    methods: ["GET", "POST", "OPTIONS"],
   })
 );
 app.use(express.json());
